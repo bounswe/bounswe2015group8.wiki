@@ -1,4 +1,4 @@
-http://i.imgur.com/Xo1vkbn.png?1
+![http://i.imgur.com/Xo1vkbn.png?1]
 
 # About Me #
 
