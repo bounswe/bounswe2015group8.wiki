@@ -1,13 +1,14 @@
-# [Home](Home.md) #
+## [Home](Home.md) ##
 
 ---
-## Research Topics ##
-* [Building Android Application](BuildingAndroidApplication.md)
-* [Crowdsourcing](Crowdsourcing.md)
-* [Semantic Tagging and Searching](SemanticTaggingAndSearching.md)
+* Research Topics
+
+  * [Building Android Application](BuildingAndroidApplication.md)
+  * [Crowdsourcing](Crowdsourcing.md)
+  * [Semantic Tagging and Searching](SemanticTaggingAndSearching.md)
 
 ---
-## Project Documentation ##
+* Project Documentation 
   * [Requirement Analysis #1](RequirementAnalysis.md)
   * [Requirement Analysis #2](Requirementsv2.md)
   * [Domain Analysis](DomainAnalysis.md)
@@ -21,7 +22,7 @@
   * [Project Plan](ProjectPlan.md)
 
 ---
-## Meeting Notes ##
+* Meeting Notes
   * [Meeting Notes #1 - 20.02.15 - Fr](MeetingNotes1.md)
   * [Meeting Notes #2 - 04.03.15 - Wed](MeetingNotes2.md)
   * [Customer Meeting Notes - 04.03.15 - Wed](CustomerMeetingNotes.md)
@@ -30,7 +31,7 @@
 
 
 ---
-## Group Members ##
+* Group Members
 
   * [Başak Tuğçe Eskili](BasakTugceEskili.md)
   * [Berk Salmanoğlu](BerkSalmanoglu.md)
