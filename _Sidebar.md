@@ -20,8 +20,8 @@
   * [Sequence Diagram](SequenceDiagrams.md)
   * [Test Cases](TestCases.md)
   * [Project Plan](ProjectPlan.md)
-  * [RAM] (RAM.md)
-  * [Doxygen Documentation] (DoxygenDocumentation.md)
+  * [RAM](RAM.md)
+  * [Doxygen Documentation](DoxygenDocumentation.md)
 
 ---
 * Meeting Notes
