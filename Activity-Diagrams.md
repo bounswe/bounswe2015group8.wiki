@@ -4,6 +4,9 @@
 2. View a Post
 ![Activity Diagram for View a Post](http://i.imgur.com/BYOE5eD.png)
 
+3. Comment a Post
+![Activity Diagram for Comment a Post](http://i.imgur.com/y5qbMr4.png)
+
 4. Subscribe/Unsubscribe
 ![Activity Diagram for Subscribe/Unsubscribe](http://i.imgur.com/U1YL5MH.png)
 
