@@ -4,5 +4,8 @@
 4. Subscribe/Unsubscribe
 ![Activity Diagram for Subscribe/Unsubscribe](http://i.imgur.com/U1YL5MH.png)
 
+6. Upload a Post
+![Activity Diagram for Uploading a Post](http://i.imgur.com/4UFNhe0.jpg)
+
 7. Rate a Post
 ![Activity Diagram for Rate a Post](http://i.imgur.com/FAvqvf5.png)
