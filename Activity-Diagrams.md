@@ -9,3 +9,6 @@
 
 7. Rate a Post
 ![Activity Diagram for Rate a Post](http://i.imgur.com/FAvqvf5.png)
+
+8. View a Post
+![Activity Diagram for View a Post](http://i.imgur.com/BYOE5eD.png)
