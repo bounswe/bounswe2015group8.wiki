@@ -17,5 +17,8 @@
 ![Activity Diagram for Uploading a Post](http://i.imgur.com/EqMV6kJ.png)
 
 7. Rate a Post
-![Activity Diagram for Rate a Post](http://i.imgur.com/FAvqvf5.png)
+![Activity Diagram for Rating a Post](http://i.imgur.com/FAvqvf5.png)
 
+
+Main Diagram
+![Main Diagram](http://i.imgur.com/WW7EsYO.png)
