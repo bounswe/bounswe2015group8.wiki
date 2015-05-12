@@ -11,7 +11,6 @@
   * Buğrahan Memiş
   * Sinan Harputluoglu
   * Siray Ocak
-  * Başak Tuğçe Eskili
   * Muhammed Arslanbenzer
   * Gokcan Cantali
   * Mert Yasin
