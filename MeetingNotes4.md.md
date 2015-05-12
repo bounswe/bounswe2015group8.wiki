@@ -1,4 +1,4 @@
-# Meeting #3 - 18 March 2015, Wednesday #
+# Meeting #4 - 18 March 2015, Wednesday #
 
 **Location:** Eta B
 
