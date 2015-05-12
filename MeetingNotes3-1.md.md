@@ -1,4 +1,4 @@
-# Meeting #4 - 17th Mar 2015, Tuesday #
+# Meeting #3 - 17th Mar 2015, Tuesday #
 
 **Location:** Superdorm Study Room
 
