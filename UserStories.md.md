@@ -7,9 +7,9 @@
   * As a user, I write comments under a post, so that I can share my thoughts and feelings about objects I see.
   * As a user, I want to post an image about our traditional food, so that other people can see it.
   * As a user, I want to rate posts or see posts, so that people who share those can have ideas about their posts.
-  * As a user, I want to hear voices of traditional instruments.
-  * As a user, I want to see some recipes of traditional meals
-  * As a user, I want to edit my post so I can fix a mistake I made in it.
+  * As a user, I want to hear voices of traditional instruments so that I can learn about other cultures' music taste.
+  * As a user, I want to see some recipes of traditional meals so that I can learn other culturel foods and cook them.
+  * As a user, I want to edit my post, so that I can fix a mistake I made in it.
   * As a user, I want to report the incorrect posts.
   * As a user, I want to be recommended by the system based on my interests.
   * As a user, I want to delete my post in case i don’t want it to be seen anymore.
