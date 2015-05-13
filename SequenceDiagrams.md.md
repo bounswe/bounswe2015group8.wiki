@@ -81,7 +81,7 @@ Version 1.0
   * If there are far too many results to show at one time, the system shall sort the results based on some parameters (such as popularity, number of likes etc.) and group them into pages.
   * If there is no related result, the system shall tell the user that no such post is available.
 
-![http://i.imgur.com/ohU90ay.png](http://i.imgur.com/ohU90ay.png)
+![http://i.imgur.com/gsg1c8C.png](http://i.imgur.com/gsg1c8C.png)
 
 ## Sequence Diagram 5 ##
 
