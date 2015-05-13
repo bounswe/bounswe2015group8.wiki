@@ -28,6 +28,6 @@
   * As a guest, I want to be able to specify my email, username and password when registering.
   * As a user, I want to be able to change my email and password.
   * As a user, I want to be able to search by tags
-  * As a developer, I want to be able to access the API easily
-  * As a developer, I want to be able to access anything that a user normally can
-  * As a developer, I want to receive the information in a commonly used format (XML, JSON, etc).
+  * As a developer, I want to be able to access the API easily so I can use it when I want to develop other features.
+  * As a developer, I want to be able to access anything that a user normally can so I can see the possible bugs they may encounter.
+  * As a developer, I want to receive the information in a commonly used format (XML, JSON, etc) so that I can use the information in my project.
