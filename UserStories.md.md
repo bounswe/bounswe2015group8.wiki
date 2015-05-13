@@ -10,9 +10,9 @@
   * As a user, I want to hear voices of traditional instruments so that I can learn about other cultures' music taste.
   * As a user, I want to see some recipes of traditional meals so that I can learn other culturel foods and cook them.
   * As a user, I want to edit my post, so that I can fix a mistake I made in it.
-  * As a user, I want to report the incorrect posts.
-  * As a user, I want to be recommended by the system based on my interests.
-  * As a user, I want to delete my post in case i don’t want it to be seen anymore.
+  * As a user, I want to report the incorrect posts so that system includes correct information.
+  * As a user, I want to be recommended by the system based on my interests so that I can learn more about my interests..
+  * As a user, I want to delete my post so that an old or uncorrect post is not seen anymore.
   * As a user, I want to see the users who are interested in the same history.
   * As a user, I want a simple design
   * As a user, I want to see my posts altogether so that I can access them and edit when I need.
