@@ -13,12 +13,12 @@
   * As a user, I want to report the incorrect posts so that system includes correct information.
   * As a user, I want to be recommended by the system based on my interests so that I can learn more about my interests..
   * As a user, I want to delete my post so that an old or uncorrect post is not seen anymore.
-  * As a user, I want to see the users who are interested in the same history.
-  * As a user, I want a simple design
+  * As a user, I want to see the users who are interested in the same history so that I can follow them.
+  * As a user, I want a simple design so that I can intuitively know how to use the site.
   * As a user, I want to see my posts altogether so that I can access them and edit when I need.
-  * As a user, I want to see posts about locations near to my current location.
-  * As a user, I want a subscription system to follow other users.
-  * As a user, I want a search history.
+  * As a user, I want to see posts about locations near to my current location so that I can quickly find relevant posts.
+  * As a user, I want a subscription system to follow other users so that I am notified of their new posts.
+  * As a user, I want a search history so that I can return to my previous searches.
   * As a user, I want to create a new location if it does not exist in the system.
   * As a user, I want to block users in case I don’t want to see their contributions.
   * As a user, I want to be a part of the decision making process for reported items.
