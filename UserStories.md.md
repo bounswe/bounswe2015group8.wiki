@@ -1,7 +1,8 @@
 # User Stories #
-  * As a guest, I search some cultural heritages.
-  * As a guest, I register to system.
-  * As a guest, I read comments under a post.
+  * As a guest, I search and find some cultural heritages so that I can learn about other cultures.
+  * As a guest, I register to system so that I can become a member and use the full functionality of the system.
+  * As a guest, I would like to read comments under a post so that I can follow the discussions and details about the cultural heritage.
+  * As a user, I want to have a secure password resetting system so that if I forget my password, I can change it using my email.
   * As a user, I log in to the system, so that I can use the features of the application.
   * As a user, I write comments under a post, so that I can share my thoughts and feelings about objects I see.
   * As a user, I want to post an image about our traditional food, so that other people can see it.
