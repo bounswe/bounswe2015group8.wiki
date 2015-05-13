@@ -25,9 +25,9 @@
   * As a user, I want to see recommendations based on the current page I am viewing.
   * As a user, I want to be directed to similar entries if I make a typo, or if multiple pages of the same name exists.
   * As a user, I want to be emailed if there are any new stories on items I rated highly.
-  * As a guest, I want to be able to specify my email, username and password when registering.
-  * As a user, I want to be able to change my email and password.
-  * As a user, I want to be able to search by tags
+  * As a guest, I want to be able to specify my email, username and password when registering, so that the website will be given necessary information of me.
+  * As a user, I want to be able to change my email and password, so that I am free to do any change on my personal information.
+  * As a user, I want to be able to search by tags, so that I can easily find posts related the tag that I would like to do so.
   * As a developer, I want to be able to access the API easily so I can use it when I want to develop other features.
   * As a developer, I want to be able to access anything that a user normally can so I can see the possible bugs they may encounter.
   * As a developer, I want to receive the information in a commonly used format (XML, JSON, etc) so that I can use the information in my project.
