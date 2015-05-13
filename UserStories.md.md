@@ -2,10 +2,10 @@
   * As a guest, I search some cultural heritages.
   * As a guest, I register to system.
   * As a guest, I read comments under a post.
-  * As a user, I log in system.
-  * As a user, I write comments under a post.
-  * As a user, I want to post an image about our traditional food so other people can see it.
-  * As a user, I want to rate posts or see posts in order
+  * As a user, I log in to the system, so that I can use the features of the application.
+  * As a user, I write comments under a post, so that I can share my thoughts and feelings about objects I see.
+  * As a user, I want to post an image about our traditional food, so that other people can see it.
+  * As a user, I want to rate posts or see posts, so that people who share those can have ideas about their posts.
   * As a user, I want to hear voices of traditional instruments.
   * As a user, I want to see some recipes of traditional meals
   * As a user, I want to edit my post so I can fix a mistake I made in it.
