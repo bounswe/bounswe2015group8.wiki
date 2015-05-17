@@ -39,7 +39,7 @@ Version 1.0
   * If the information is valid, the system shall enable the user into the system.
   * If the information is invalid, the system shall not let the user in and shall warn the user about the invalid information.
 
-![http://i.imgur.com/j8LFsSK.png](http://i.imgur.com/j8LFsSK.png)
+![http://i.imgur.com/um6z4ic.png](http://i.imgur.com/um6z4ic.png)
 
 ## Sequence Diagram 3 ##
 
