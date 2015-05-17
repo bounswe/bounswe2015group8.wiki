@@ -20,7 +20,7 @@ Version 1.0
   * The guest user is a _member_ (registered user) now.
   * He/she shall be able to log in to the system.
 
-![http://i.imgur.com/gtEEaBS.png](http://i.imgur.com/gtEEaBS.png)
+![http://i.imgur.com/a3csPGu.png](http://i.imgur.com/a3csPGu.png)
 
 ## Sequence Diagram 2 ##
 
