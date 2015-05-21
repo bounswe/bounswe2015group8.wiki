@@ -1,4 +1,4 @@
-# Meeting #6 - 4th April 2015, Saturday #
+# Meeting #7 - 4th April 2015, Saturday #
 
 **Location:** Superdorm Tv Room
 
