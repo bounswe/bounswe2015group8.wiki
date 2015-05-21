@@ -32,6 +32,7 @@
   * [Meeting Notes #3 - 17.03.15 - Tue](MeetingNotes3.md)
   * [Meeting Notes #4 - 18.03.15 - Wed](MeetingNotes4.md)
   * [Meeting Notes #5 - 22.03.15 - Sun](MeetingNotes5.md)
+  * [Meeting Notes #6 - 23.03.15 - Mon](MeetingNotes6.md)
   * [Meeting Notes #7 - 04.04.15 - Sat](MeetingNotes7.md)
   * [Meeting Notes #8 - 11.05.15 - Mon](MeetingNotes8.md)
   * [Meeting Notes #9 - 13.05.15 - Wed](MeetingNotes9.md)
