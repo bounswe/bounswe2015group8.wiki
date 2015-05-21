@@ -19,12 +19,12 @@
   * As a user, I want to see posts about locations near to my current location so that I can quickly find relevant posts.
   * As a user, I want a subscription system to follow other users so that I am notified of their new posts.
   * As a user, I want a search history so that I can return to my previous searches.
-  * As a user, I want to create a new location if it does not exist in the system.
+  * As a user, I want to create a new location if it does not exist in the system so that next time it will be available to everyone.
   * As a user, I want to block users in case I don’t want to see their contributions.
-  * As a user, I want to be a part of the decision making process for reported items.
-  * As a user, I want to see recommendations based on the current page I am viewing.
-  * As a user, I want to be directed to similar entries if I make a typo, or if multiple pages of the same name exists.
-  * As a user, I want to be emailed if there are any new stories on items I rated highly.
+  * As a user, I want to be a part of the decision making process for reported items so that I can closely follow the progress.
+  * As a user, I want to see recommendations based on the current page I am viewing so that I can easily find new content that appeals to me.
+  * As a user, I want to be directed to similar entries if I make a typo, or if multiple pages of the same name exists so that I can see the actual page I would like to see.
+  * As a user, I want to be emailed if there are any new stories on items I rated highly so that I can check them too.
   * As a guest, I want to be able to specify my email, username and password when registering, so that the website will be given necessary information of me.
   * As a user, I want to be able to change my email and password, so that I am free to do any change on my personal information.
   * As a user, I want to be able to search by tags, so that I can easily find posts related the tag that I would like to do so.
