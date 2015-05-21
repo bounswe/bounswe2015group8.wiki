@@ -1,4 +1,4 @@
-# Meeting #7 - 11st May 2015, Monday #
+# Meeting #8 - 11st May 2015, Monday #
 
 **Location:** Eta Lounge
 
