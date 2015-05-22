@@ -20,7 +20,7 @@
   * As a user, I want a subscription system to follow other users so that I am notified of their new posts.
   * As a user, I want a search history so that I can return to my previous searches.
   * As a user, I want to create a new location if it does not exist in the system so that next time it will be available to everyone.
-  * As a user, I want to block users in case I don’t want to see their contributions.
+  * As a user, I want to block users so that I don’t see their contributions.
   * As a user, I want to be a part of the decision making process for reported items so that I can closely follow the progress.
   * As a user, I want to see recommendations based on the current page I am viewing so that I can easily find new content that appeals to me.
   * As a user, I want to be directed to similar entries if I make a typo, or if multiple pages of the same name exists so that I can see the actual page I would like to see.
@@ -28,6 +28,6 @@
   * As a guest, I want to be able to specify my email, username and password when registering, so that the website will be given necessary information of me.
   * As a user, I want to be able to change my email and password, so that I am free to do any change on my personal information.
   * As a user, I want to be able to search by tags, so that I can easily find posts related the tag that I would like to do so.
-  * As a developer, I want to be able to access the API easily so I can use it when I want to develop other features.
-  * As a developer, I want to be able to access anything that a user normally can so I can see the possible bugs they may encounter.
+  * As a developer, I want to be able to access the API easily so that I can use it when I want to develop other features.
+  * As a developer, I want to be able to access anything that a user normally can so that I can see the possible bugs they may encounter.
   * As a developer, I want to receive the information in a commonly used format (XML, JSON, etc) so that I can use the information in my project.
