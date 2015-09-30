@@ -44,7 +44,7 @@ The project will be web based and it will also have an Android application. An A
 
   * [Başak Tuğçe Eskili](BasakTugceEskili.md)
   * [Berk Salmanoğlu](BerkSalmanoglu.md)
-  * [Buğrahan Memiş](BugrahanMemis.md
+  * [Buğrahan Memiş](BugrahanMemis.md)
   * [Doruk Kilitçioğlu](DorukKilitcioglu.md) _(Group Communicator)_
   * [Gökcan Çantalı](GokcanCantali.md)
   * [Göktuğ Erce Gürel](GoktugErceGurel.md)
