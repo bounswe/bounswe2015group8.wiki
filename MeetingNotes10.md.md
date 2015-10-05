@@ -20,4 +20,5 @@
 
 # What was done at meeting #
  * Revising requirements.
+ * Revising the project plan.
  * Working on the presentation.
