@@ -44,11 +44,9 @@
   * [Başak Tuğçe Eskili](BasakTugceEskili.md)
   * [Berk Salmanoğlu](BerkSalmanoglu.md)
   * [Buğrahan Memiş](BugrahanMemis.md)
-  * [Burak Tepedelen](BurakTepedelen.md)
   * [Doruk Kilitçioğlu](DorukKilitcioglu.md) _(Group Communicator)_
   * [Gökcan Çantalı](GokcanCantali.md)
   * [Göktuğ Erce Gürel](GoktugErceGurel.md)
   * [Mert Yaşin](MertYasin.md)
   * [Muhammed Ali Arslanbenzer](MuhammedAliArslanbenzer.md)
-  * [Sinan Harputluoğlu](SinanHarputluoglu.md)
   * [Siray Ocak](SirayOCAK.md)
