@@ -97,7 +97,7 @@ The aim of this document is to explain the requirements of our 'Cultural Heritag
       * 1.7.2 - Cultural heritage objects shall be semantically tagged by the user.
       * 1.7.3 - Cultural heritage objects shall contain fields creator, date and place.
       * 1.7.4 - Cultural heritage object fields shall be optional and provide support for more than one input.
-      * 1.7.5 - Cultural heritage objects shall be linked at least zero posts.
+      * 1.7.5 - Cultural heritage objects shall be linked to at least zero posts.
 > > ##### **1.8. Semantic Tags Requirements** #####
       * 1.8.1 - Members shall be able to add semantic tags to the system.
       * 1.8.2 - Members shall be guided to create well defined and mutually exclusive semantic tags.
@@ -107,15 +107,15 @@ The aim of this document is to explain the requirements of our 'Cultural Heritag
 > ### **2. Non-Functional Requirements** ###
 > > #### **2.1. Supportability and Maintainability** ####
       * 2.1.1 - The system shall be updated according to the new technologies and have its bugs fixed regularly.
-      * 2.1.2 -  The system shall be able to deal with additional international conventions such as languages, or number formats, styles.
-      * 2.1.3 - The system shall support the use of multiple browsers such as Safari, Google Chrome And Mozilla Firefox and maybe some newer versions of Internet Explorer.
+      * 2.1.2 - The system shall be able to deal with additional international conventions such as languages, or number formats, styles.
+      * 2.1.3 - The system shall support the use of multiple browsers.
 > > #### **2.2. Usability** ####
-      * 2.2.1 - The user manual shall be well structured.
-      * 2.2.2 - There shall be informative error messages (when necessary)
+      * 2.2.1 - The user manual shall be well structured and easily readable by the end-users.
+      * 2.2.2 - There shall be informative error messages (when necessary).
       * 2.2.3 - The graphical user interface shall not be complicated and well-formed.
 > > #### **2.3. Reliability** ####
-      * 2.3.1 - The system shall be available for service when requested by end-users and shall have an availability of 99%.
-      * 2.3.2 - The system shall have a failure rate as low as possible.
+      * 2.3.1 - The system shall be available for service when requested by end-users and shall have an availability of 90%, at least.
+      * 2.3.2 - The system shall have a failure rate as low as possible, not more than 10% of the time.
 > > #### **2.4. Effectiveness** ####
       * 2.4.1 - Minimum average response time of system and application shall be obtained.
       * 2.4.2 - The system shall be capable of recovering itself quickly.
@@ -124,3 +124,4 @@ The aim of this document is to explain the requirements of our 'Cultural Heritag
 > > #### **2.6. Security** ####
       * 2.6.1 - Unauthorized access to the system and its data is not allowed
       * 2.6.2 - All program data must be backed up in a convenient period of time and the backup copies stored in a secure location which is not in the same location of storage as the system.
+      * 2.6.3 - The system of the application shall have protection against SQL injection attacks. 
