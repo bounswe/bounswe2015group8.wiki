@@ -1,4 +1,4 @@
-# Meeting #13 - 13 October 2015, Wednesday#
+# Meeting #13 - 13 October 2015, Tuesday#
 
 **Location:** ETA A2
 
