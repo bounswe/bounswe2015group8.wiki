@@ -21,7 +21,7 @@
     + Creating tables assigned to Buğrahan Memiş
  
  * Revising Milestones
-    + Sign up & Log in system->1st milestone/ Due 27.10.2015
+    + Sign up & Log in system->1st milestone/ Due: 27.10.2015
     + Searching System with Semantic Search-> 2nd milestone/ Due: 17.10.2015
     + Recommendation System-> 3rd milestone/ Due: 08.12.2015
     + Deployment-> 4th milestone/ Due: 22.12.2015
