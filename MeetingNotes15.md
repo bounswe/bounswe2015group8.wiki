@@ -17,7 +17,7 @@
 # What was done at meeting #
 
  * Revising Project Plan
-    + Database design->Monday 15.00-17.00
+    + Database design->19.10.2015 15.00-17.00
     + Creating tables assigned to Buğrahan Memiş
  
  * Revising Milestones
