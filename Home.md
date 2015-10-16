@@ -45,6 +45,7 @@ The project will be web based and it will also have an Android application. An A
   * [Meeting Notes #12 - 12.10.15 - Mon](MeetingNotes12)
   * [Meeting Notes #13 - 13.10.15 - Mon](MeetingNotes13)
   * [Meeting Notes #14 - 14.10.15 - Wed](MeetingNotes14)
+  * [Meeting Notes #15 - 16.10.15 - Fri](MeetingNotes15)
 
 ## Group Members ##
 
