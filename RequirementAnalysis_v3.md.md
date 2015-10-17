@@ -98,10 +98,15 @@ The aim of this document is to explain the requirements of our 'Cultural Heritag
       * 1.7.3 - Cultural heritage objects shall contain fields creator, date and place.
       * 1.7.4 - Cultural heritage object fields shall be optional and provide support for more than one input.
       * 1.7.5 - Cultural heritage objects shall be linked to at least zero posts.
-> > ##### **1.8. Semantic Tags Requirements** #####
+> > #### **1.8. Semantic Tags Requirements** ####
       * 1.8.1 - Members shall be able to add semantic tags to the system.
       * 1.8.2 - Members shall be guided to create well defined and mutually exclusive semantic tags.
-
+> > #### **1.9. Feed Requirements** ####
+      * 1.9.1 - Members shall be able to view a feed after signing into the system.
+      * 1.9.2 - If the member does not follow any other member and has not liked/rated/commented on a post, the feed shall consist of the recently most popular posts.
+      * 1.9.3 - If the member does not follow any other member but has liked/rated/commented on a post, the feed shall include some other posts from the same cultural heritage object.
+      * 1.9.4 - If the member follows some other members, the feed shall include their recent posts.
+      * 1.9.5 - The members shall be able to sort the posts on the feed based on the date they are created.
 
 
 > ### **2. Non-Functional Requirements** ###
