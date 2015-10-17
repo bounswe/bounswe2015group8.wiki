@@ -20,7 +20,7 @@
   * [Class Diagram](ClassDiagram.md)
   * [Sequence Diagram](SequenceDiagrams.md)
   * [Test Cases](TestCases.md)
-  * [Project Plan](ProjectPlan.md)
+  * [Project Plan (_UPDATED!_)](ProjectPlan.md)
   * [RAM](RAM.md)
   * [Doxygen Documentation](DoxygenDocumentation.md)
   * [Activity Diagrams](Activity-Diagrams)
