@@ -1,6 +1,6 @@
-# Meeting #14 - 14 October 2015, Tuesday#
+# Meeting #15 - 16 October 2015, Friday#
 
-**Location:** Hangouts
+**Location:** Google Hangouts
 
 **Time:** 22.00
 
@@ -17,7 +17,7 @@
 # What was done at meeting #
 
  * Revising Project Plan
-    + Database design->19.10.2015 15.00-17.00
+    + Database design -> 19.10.2015 15.00-17.00
     + Creating tables assigned to Buğrahan Memiş
  
  * Revising Milestones
@@ -26,5 +26,5 @@
     + Recommendation System-> 3rd milestone/ Due: 08.12.2015
     + Deployment-> 4th milestone/ Due: 22.12.2015
 
- * IDE for WEB was decided as Intellij
+ * IDE for WEB was decided as IntelliJ
  * Tasks were assigned 
