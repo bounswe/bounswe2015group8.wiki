@@ -9,14 +9,18 @@
 
 ![http://i.imgur.com/3XUrBGJ.jpg](http://i.imgur.com/3XUrBGJ.jpg)
 
-### _Mockup #3: Stories View_ ###
+### _Mockup #3: Home Page_ ###
+
+![http://i.imgur.com/zXARgQP.png](http://i.imgur.com/zXARgQP.png)
+
+### _Mockup #4: Stories View_ ###
 
 ![http://i.imgur.com/WNGIBUX.png](http://i.imgur.com/WNGIBUX.png)
 
 ![http://i.imgur.com/2FlYkJN.png](http://i.imgur.com/2FlYkJN.png)
 
 
-### _Mockup #4: Search_ ###
+### _Mockup #5: Search_ ###
 
 ![http://i.imgur.com/y207bOS.png](http://i.imgur.com/y207bOS.png)
 
