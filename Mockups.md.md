@@ -11,7 +11,7 @@
 
 ### _Mockup #3: Home Page_ ###
 
-![http://i.imgur.com/zXARgQP.png](http://i.imgur.com/zXARgQP.png)
+![http://i.imgur.com/ZLuK3vP.png](http://i.imgur.com/ZLuK3vP.png)
 
 ### _Mockup #4: Stories View_ ###
 
@@ -26,7 +26,7 @@
 
 ### _Mockup #6: Notifications_ ###
 
-![http://i.imgur.com/1uffBHP.png](http://i.imgur.com/1uffBHP.png)
+![http://i.imgur.com/oNPZWlq.png](http://i.imgur.com/oNPZWlq.png)
 
 ## Android ##
 
