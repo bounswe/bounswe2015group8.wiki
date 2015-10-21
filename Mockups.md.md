@@ -24,6 +24,10 @@
 
 ![http://i.imgur.com/y207bOS.png](http://i.imgur.com/y207bOS.png)
 
+### _Mockup #6: Notifications_ ###
+
+![http://i.imgur.com/1uffBHP.png](http://i.imgur.com/1uffBHP.png)
+
 ## Android ##
 
 ### _Mockup #1: Login_ ###
