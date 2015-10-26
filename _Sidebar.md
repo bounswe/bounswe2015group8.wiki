@@ -45,6 +45,7 @@
   * [Meeting Notes #15 - 16.10.15 - Fri](MeetingNotes15)
   * [Customer Meeting Notes - 20.10.15 - Tue](CustomerMeetingNotes2)
   * [Meeting Notes #16 - 20.10.15 - Tue](MeetingNotes16)
+  * [Meeting Notes #17 - 26.10.15 - Mon](MeetingNotes17)
 
 
 ---
