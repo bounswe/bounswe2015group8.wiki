@@ -50,7 +50,7 @@ The project will be web based and it will also have an Android application. An A
   * [Customer Meeting Notes - 20.10.15 - Tue](CustomerMeetingNotes2)
   * [Meeting Notes #16 - 20.10.15 - Tue](MeetingNotes16)
   * [Meeting Notes #17 - 26.10.15 - Mon](MeetingNotes17)
-
+  * [Meeting Notes #18 - 03.11.15 - Tue](MeetingNotes18)
 ## Group Members ##
 
   * [Başak Tuğçe Eskili](BasakTugceEskili.md)
