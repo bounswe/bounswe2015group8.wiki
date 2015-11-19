@@ -76,7 +76,7 @@ The aim of this document is to explain the requirements of our 'Cultural Heritag
       * 1.3.6 - Tags of the posts shall be categorized regarding the location, culture, time, language etc.
       * 1.3.7 - Users shall be able to post location tags by using Google Maps interface.
       * 1.3.8 - Users shall be able to add non-location tags by text.
-      * 1.3.9 - Users shall be able to rate posts 1-5 and like them.
+      * 1.3.9 - Users shall be able to upvote/downvote posts.
 > > #### **1.4. Search Requirements** ####
       * 1.4.1 - The system shall provide a search mechanism for searching among the posts and cultural heritage objects.
       * 1.4.2 - The search mechanism shall include search by the tags of the post, username of the post owner, and fields of cultural heritage objects.
