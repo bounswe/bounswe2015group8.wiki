@@ -52,6 +52,7 @@ The project will be web based and it will also have an Android application. An A
   * [Meeting Notes #17 - 26.10.15 - Mon](MeetingNotes17)
   * [Meeting Notes #18 - 03.11.15 - Tue](MeetingNotes18)
   * [Meeting Notes #19 - 06.11.15 - Fri](MeetingNotes19)
+
 ## Group Members ##
 
   * [Başak Tuğçe Eskili](BasakTugceEskili.md)
