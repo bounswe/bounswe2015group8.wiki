@@ -71,17 +71,17 @@ The aim of this document is to explain the requirements of our 'Cultural Heritag
       * 1.3.1 - Posts shall consist of texts/videos/images or combinations of those.
       * 1.3.2 - Each post shall only have one owner.
       * 1.3.3 - Each post shall be editable and removable by the owner.
-      * 1.3.4 - Each post shall contain at least one tag.
+      * 1.3.4 - Each post shall be able to contain any number of tags.
       * 1.3.5 - Each post shall be able to be linked to at least one cultural heritage object.
-      * 1.3.6 - Tags of the posts shall be categorized regarding the location, culture, time, language etc.
-      * 1.3.7 - Users shall be able to post location tags by using Google Maps interface.
+      * 1.3.6 - Tags of the posts shall be categorized regarding the context of the tag, which can be location, culture, time, language etc.
+      * 1.3.7 - Users shall be able to post location info by using Google Maps interface.
       * 1.3.8 - Users shall be able to add non-location tags by text.
       * 1.3.9 - Users shall be able to upvote/downvote posts.
 > > #### **1.4. Search Requirements** ####
       * 1.4.1 - The system shall provide a search mechanism for searching among the posts and cultural heritage objects.
       * 1.4.2 - The search mechanism shall include search by the tags of the post, username of the post owner, and fields of cultural heritage objects.
       * 1.4.3 - The search mechanism shall make use of _semantic search_ by allowing user to enter semantic tags.
-      * 1.4.4 - The search results shall return cultural heritage objects and posts.
+      * 1.4.4 - The search results shall return cultural heritage objects or posts based on the user's preference.
       * 1.4.5 - When the user searches a query which does not return any results, the system shall give some related results by using semantic search and recommendations.
 > > #### **1.5. Subscription Requirements** ####
       * 1.5.1 - The system shall provide a subscription system.
@@ -92,10 +92,11 @@ The aim of this document is to explain the requirements of our 'Cultural Heritag
       * 1.6.3 - Recommendations will be based on tags.
       * 1.6.4 - Recommendations upon liking or rating posts shall return posts of the same cultural heritage object that have similar tags. If there are no similar posts, posts of other cultural heritage objects that have similar tags will be returned.
       * 1.6.5 - Recommendations upon searching something that does not return any results will provide the user the correct version of the input if the input has a typo, and will return entries in the same semantic domain (if specified) that has the maximum amount of common tags to the given input.
+      * 1.6.6 - Recommendations shall include the heritages which a member's following members follow. 
 > > #### **1.7. Cultural Heritage Object Requirements** ####
       * 1.7.1 - Cultural heritage objects shall be unique.
       * 1.7.2 - Cultural heritage objects shall be semantically tagged by the user.
-      * 1.7.3 - Cultural heritage objects shall contain fields creator, date and place.
+      * 1.7.3 - Cultural heritage objects shall contain fields name, description, date and place.
       * 1.7.4 - Cultural heritage object fields shall be optional and provide support for more than one input.
       * 1.7.5 - Cultural heritage objects shall be linked to at least zero posts.
 > > #### **1.8. Semantic Tags Requirements** ####
@@ -103,9 +104,9 @@ The aim of this document is to explain the requirements of our 'Cultural Heritag
       * 1.8.2 - Members shall be guided to create well defined and mutually exclusive semantic tags.
 > > #### **1.9. Feed Requirements** ####
       * 1.9.1 - Members shall be able to view a feed after signing into the system.
-      * 1.9.2 - If the member does not follow any other member and has not liked/rated/commented on a post, the feed shall consist of the recently most popular posts.
+      * 1.9.2 - If the member does not follow any other member and has not liked/rated/commented on a post, the feed shall consist of the recently most popular posts/heritages.
       * 1.9.3 - If the member does not follow any other member but has liked/rated/commented on a post, the feed shall include some other posts from the same cultural heritage object.
-      * 1.9.4 - If the member follows some other members, the feed shall include their recent posts.
+      * 1.9.4 - If the member follows some other members, the feed shall include their recent posts/heritages.
       * 1.9.5 - The members shall be able to sort the posts on the feed based on the date they are created.
 > > #### **1.10. Notification Requirements** ####
       * 1.10.1 - Members shall be notified by a message in the system, when some other person starts following them or when there is a new post in one of the cultural heritage objects they are following.
