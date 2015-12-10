@@ -70,7 +70,7 @@ The aim of this document is to explain the requirements of our 'Cultural Heritag
 > > #### **1.3. Post Requirements** ####
       * 1.3.1 - Posts shall consist of texts/videos/images or combinations of those.
       * 1.3.2 - Each post shall only have one owner.
-      * 1.3.3 - Each post shall be editable and removable by the owner.
+      * 1.3.3 - Each post shall be editable by the owner.
       * 1.3.4 - Each post shall be able to contain any number of tags.
       * 1.3.5 - Each post shall be able to be linked to at least one cultural heritage object.
       * 1.3.6 - Tags of the posts shall be categorized regarding the context of the tag, which can be location, culture, time, language etc.
