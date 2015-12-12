@@ -55,19 +55,12 @@ Some of your methods can become shorter and for that, I would like to suggest a 
 For example, consider the below code piece you wrote in "HeritageApi.java":
 
     public String getPostById(@RequestBody int id) {
-
         ArrayList<Post> posts = HeritageUtility.getPostList();
-
         for (Post p : posts) {
-
             if (p.getId() == id) {
-
                 return gson.toJson(p);
-
             }
-
         }
-
         return Integer.toString(POST_DOES_NOT_EXIST);
     }
 
