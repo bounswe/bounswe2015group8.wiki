@@ -18,6 +18,7 @@ There doesn't seem to be a major bug with your code, but I think a few so-called
 These are some minor issues which you can solve easily. In addition there are some features that, I think, should be in the system.
   *  An API for getting the heritages of a post. This might be useful once we connect a post with more heritages.
   *  An API for editing a post. (If you have done that, you can ignore this one)
+  * Default constructor is missing in PostApiModel. Even though it might be necessary, it would be better to include it.
 
 But it would be better to talk to the Android team for more suggestions and details regarding the API.   
 ##### *Conventions*
@@ -64,7 +65,7 @@ For example, consider the below code piece you wrote in "HeritageApi.java":
         return Integer.toString(POST_DOES_NOT_EXIST);
     }
 
-Here, you are selecting every post object from the database and iterate over them to check which one has the requested id. Even though this will work as intended, it has some problems. Using this approach not only lengthens the amount of code you have to write, but also causes the application to consume more RAM. Right now, when we have a few number of records in our database, it is fine. But, if our database gets larger, it will cause some serious performance issues. So, instead of getting all the records into the application, you can filter the records in Database level, and get only the requested record. Let's say you have a function called 'getPostById' which performs just what I said. Then, your code becomes liek this:
+Here, you are selecting every post object from the database and iterate over them to check which one has the requested id. Even though this will work as intended, it has some problems. Using this approach not only lengthens the amount of code you have to write, but also causes the application to consume more RAM. Right now, when we have a few number of records in our database, it is fine. But, if our database gets larger, it will cause some serious performance issues. So, instead of getting all the records into the application, you can filter the records in Database level, and get only the requested record. Let's say you have a function called 'getPostById' which performs just what I said. Then, your code becomes like this:
 
     public String getPostById(@RequestBody int id) {
         Post post = HeritageUtility.getPostById(id);
@@ -76,6 +77,13 @@ Here, you are selecting every post object from the database and iterate over the
 
 This is both a cleaner and shorter code to use.
 
+##### *Construct Styles:*
+I also want to talk briefly about your construct styles. 
+  +  **Loops:** I like the way you use for loops. You used them as 'foreach' instead of regular for loops and we don't have to keep track of the index. Although, I suggest you to use a longer name for iterating variables.
+  +  **Classes:** You have many classes and it seems that they are layered. It is really good that you use layered architecture, since it is a good practice of Object-Oriented Programming.
+  +  **Functions:** You use the same convention for functions, the same one you use for the non-static variables. Good job preserving your convention along the way!
 
+Lastly, I suggest you to use IntelliJ's code inspector. It detects even typos and other minor things that we usually choose to ignore. But since we are using IntelliJ anyway, it would be a good idea to use it before you commit your code.
 
+In overall, this was a good commit and I believe you will contribute even better commits in the future. Keep up the good work! 
    
