@@ -72,6 +72,7 @@ For example, consider the below code piece you wrote in "HeritageApi.java":
     }
 
 Here, you are selecting every post object from the database and iterate over them to check which one has the requested id. Even though this will work as intended, it has some problems. Using this approach not only lengthens the amount of code you have to write, but also causes the application to consume more RAM. Right now, when we have a few number of records in our database, it is fine. But, if our database gets larger, it will cause some serious performance issues. So, instead of getting all the records into the application, you can filter the records in Database level, and get only the requested record. Let's say you have a function called 'getPostById' which performs just what I said. Then, your code becomes liek this:
+
     public String getPostById(@RequestBody int id) {
         Post post = HeritageUtility.getPostById(id);
         if(post != null)
@@ -79,6 +80,7 @@ Here, you are selecting every post object from the database and iterate over the
         }
         return Integer.toString(POST_DOES_NOT_EXIST);
     }
+
 This is both a cleaner and shorter code to use.
 
 
