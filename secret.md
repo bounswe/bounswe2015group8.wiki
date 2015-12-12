@@ -32,12 +32,22 @@ I see that you are following a coding convention most of the time but I want to 
   **4 - API Conventions:** I have seen that you used POST method for all API calls. However, I believe this is not appropriate for REST API convention. In this convention, creating requires POST, editing requires PUT and retrieving requires GET methods. Therefore, it would be better if retrieve-based API calls (such as getPostsByHeritageId) are called via GET method instead of POST method. The other API calls (create/insert based) should stay as POST.
 
 ##### *Documentation:*
-Your code, although being pretty clear, still needs documentation for the sake of others to understand. Up until now, none of us focused on the documentation of the code, because we gave our attention to the features and functionalities of our project. Nevertheless, from now on we need to add documentation as well as implementation. Therefore, the following items are not only for you to apply, but for all of us:
+Your code, although being pretty clear, still needs documentation for the sake of others to understand. Up until now, none of us focused on the documentation of the code, because we gave our attention to the features and functionalities of our project. Nevertheless, from now on we need to add documentation as well as implementation. Therefore, the following items are not only for you to follow, but for all of us:
   *  Each function we write should include a documentation with at least the following items:
+
      **1 - Parameters of the function:** Each parameter of the function should be documented right before the function (or right after the declaration, based on the documentation tool) The documentation regarding a function parameter shall at least include the variable name, the variable type and what the parameter's role is. 
 
      **2 - Return variable of the function:** The documentation also shall include what the return type of a function is, and what role the returning element has. In other words, what does the returning variable store? What is its role?
 
   *  Classes also should be documented and in the documentation, we should explain why we need this class and what it is used for.
   * I encourage everyone to use Doxygen as a documentation tool. Since we used it last semester, we are kind of used to it.
+
+##### *Test Coverage:*
+Even though your code does not seem to produce a serious bug, it still needs to be tested. An unfortunately, there is no test written for your methods. This does not only apply to you, none of us has written unit tests until now. But from now on, every one of us must include unit tests with our implementation. 
+Now, just in case you struggle with idea of how to apply unit tests to your code, I have some test suggestions for you:
+  * For retrieve-based API calls (the ones that usually start with 'get'), you can first create an instance without using the API, and add it to the database via Hibernate. Then, you can try to retrieve the item using the API, and compare the fields of the retrieved object with the one you created. If all fields match, the test is considered a success.
+  * For insert-based API calls (the ones that usually start with 'post' or 'create'), first create an instance using the API call, and then retrieve it from the database using Hibernate, without the API. Then, compare all the fields and consider it a success if all fields match.
+The non-API functions are easier to test I believe. Just like what we did in the previous course, you can just try to call the function, and based on what you are expecting it to return and what it actually returns, consider it a success or not.
+
+
    
