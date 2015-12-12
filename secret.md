@@ -47,7 +47,32 @@ Even though your code does not seem to produce a serious bug, it still needs to 
 Now, just in case you struggle with idea of how to apply unit tests to your code, I have some test suggestions for you:
   * For retrieve-based API calls (the ones that usually start with 'get'), you can first create an instance without using the API, and add it to the database via Hibernate. Then, you can try to retrieve the item using the API, and compare the fields of the retrieved object with the one you created. If all fields match, the test is considered a success.
   * For insert-based API calls (the ones that usually start with 'post' or 'create'), first create an instance using the API call, and then retrieve it from the database using Hibernate, without the API. Then, compare all the fields and consider it a success if all fields match.
+
 The non-API functions are easier to test I believe. Just like what we did in the previous course, you can just try to call the function, and based on what you are expecting it to return and what it actually returns, consider it a success or not.
+
+##### *Modification Suggestion:*
+Some of your methods can become shorter and for that, I would like to suggest a modification on a part of the commit.
+For example, consider the below code piece you wrote in "HeritageApi.java":
+    public String getPostById(@RequestBody int id) {
+        ArrayList<Post> posts = HeritageUtility.getPostList();
+        for (Post p : posts) {
+            if (p.getId() == id) {
+                return gson.toJson(p);
+            }
+        }
+        return Integer.toString(POST_DOES_NOT_EXIST);
+    }
+
+Here, you are selecting every post object from the database and iterate over them to check which one has the requested id. Even though this will work as intended, it has some problems. Using this approach not only lengthens the amount of code you have to write, but also causes the application to consume more RAM. Right now, when we have a few number of records in our database, it is fine. But, if our database gets larger, it will cause some serious performance issues. So, instead of getting all the records into the application, you can filter the records in Database level, and get only the requested record. Let's say you have a function called 'getPostById' which performs just what I said. Then, your code becomes liek this:
+    public String getPostById(@RequestBody int id) {
+        Post post = HeritageUtility.getPostById(id);
+        if(post != null)
+            return gson.toJson(p);
+        }
+        return Integer.toString(POST_DOES_NOT_EXIST);
+    }
+This is both a cleaner and shorter code to use.
+
 
 
    
