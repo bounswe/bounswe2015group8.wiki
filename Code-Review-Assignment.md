@@ -5,3 +5,4 @@ You can check our reviews here:
 | Gokcan       | Goktug          | https://github.com/bounswe/bounswe2015group8/issues/300 |
 | Doruk        | Gokcan          | https://github.com/bounswe/bounswe2015group8/issues/302 |
 | Berk         | Bugrahan        | https://github.com/bounswe/bounswe2015group8/issues/303 |
+| Siray        | Ali             | https://github.com/bounswe/bounswe2015group8/issues/308 |
