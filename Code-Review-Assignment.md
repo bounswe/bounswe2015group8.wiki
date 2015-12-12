@@ -7,3 +7,4 @@ You can check our reviews here:
 | Berk         | Bugrahan        | https://github.com/bounswe/bounswe2015group8/issues/303 |
 | Siray        | Ali             | https://github.com/bounswe/bounswe2015group8/issues/308 |
 | Mert         | Siray           | https://github.com/bounswe/bounswe2015group8/issues/305 |
+| Bugrahan     | Doruk           | https://github.com/bounswe/bounswe2015group8/issues/299 |
