@@ -3,9 +3,9 @@ You can check our reviews here:
 | Reviewer     | Code Belongs To |  Link To Review                                         |Link to Corrected Commits|
 |:------------:|:---------------:|:-------------------------------------------------------:|:-:|
 | Gokcan       | Goktug          | <a href="https://github.com/bounswe/bounswe2015group8/issues/300">Issue 300</a> ||
-| Doruk        | Gokcan          | <a href="https://github.com/bounswe/bounswe2015group8/issues/302">Issue 302</a> | <a href="https://github.com/bounswe/bounswe2015group8/commit/52f48f6dd78d2784cfd4c2995c879e7c045f8f55">Commit #52f48f6</a>|
+| Doruk        | Gokcan          | <a href="https://github.com/bounswe/bounswe2015group8/issues/302">Issue 302</a> | <a href="https://github.com/bounswe/bounswe2015group8/commit/52f48f6dd78d2784cfd4c2995c879e7c045f8f55">Commit #52f48f6 </a>|
 | Berk         | Bugrahan        | <a href="https://github.com/bounswe/bounswe2015group8/issues/303">Issue 303</a> ||
 | Siray        | Ali             | <a href="https://github.com/bounswe/bounswe2015group8/issues/308">Issue 308</a> ||
-| Mert         | Siray           | <a href="https://github.com/bounswe/bounswe2015group8/issues/305">Issue 305</a> ||
+| Mert         | Siray           | <a href="https://github.com/bounswe/bounswe2015group8/issues/305">Issue 305</a> | <a href="https://github.com/bounswe/bounswe2015group8/commit/8c0cd3f51d9a06fc1bb9993e45468811cd81054c"> Commit #8c0cd3f </a> |
 | Bugrahan     | Doruk           | <a href="https://github.com/bounswe/bounswe2015group8/issues/299">Issue 299</a> ||
 | Goktug       | Mert            | <a href="https://github.com/bounswe/bounswe2015group8/issues/301">Issue 301</a> ||
