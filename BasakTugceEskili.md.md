@@ -2,7 +2,7 @@
 
 # About Me #
 
-I am a 3rd year Computer Engineering student at Bogazici University.
+I am a 4rd year Computer Engineering student at Bogazici University.
 
 # Contact #
 
