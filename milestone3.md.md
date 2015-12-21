@@ -81,35 +81,35 @@ page is not completed yet. For the android part, even though a feed is available
 is far from being finished. So, the satisfaction degree there is around 30%.
 
 * The requirements that have been accomplished during milestone #3 (not
-overall) are the following:
-  * 1.2.2.7 - Members shall be able to add semantic tags to cultural heritage
+overall) are the following: 
+  * 1.2.2.7 - Members shall be able to add semantic tags to cultural heritage
 objects.
-  * 1.2.2.2 - Members shall be able to edit their posts.
-  * 1.3.1 - Posts shall consist of texts/videos/images or combinations of
+  * 1.2.2.2 - Members shall be able to edit their posts.
+  * 1.3.1 - Posts shall consist of texts/videos/images or combinations of
 those.
-  * 1.3.3 - Each post shall be editable by the owner.
-  * 1.3.7 - Users shall be able to post location info by using Google Maps
+  * 1.3.3 - Each post shall be editable by the owner.
+  * 1.3.7 - Users shall be able to post location info by using Google Maps
 interface.
-  * 1.3.8 - Users shall be able to add non-location tags by text.
-  * 1.4.1 - The system shall provide a search mechanism for searching among
+  * 1.3.8 - Users shall be able to add non-location tags by text.
+  * 1.4.1 - The system shall provide a search mechanism for searching among
 the posts and cultural heritage objects.
-  * 1.4.2 - The search mechanism shall include search by the tags of the post,
+  * 1.4.2 - The search mechanism shall include search by the tags of the post,
 username of the post owner, and fields of cultural heritage objects. (partly
 done, only tags right now)
-  * 1.4.3 - The search mechanism shall make use of _semantic search_ by
+  * 1.4.3 - The search mechanism shall make use of _semantic search_ by
 allowing user to enter semantic tags.
-  * 1.4.4 - The search results shall return cultural heritage objects or posts
+  * 1.4.4 - The search results shall return cultural heritage objects or posts
 based on the user's preference
-  * 1.5.1 - The system shall provide a subscription system.
-  * 1.5.2 - Members shall be able to follow/unfollow other members.
-  * 1.6.1 - The system shall provide a recommendation system.
-  * 1.6.6 - Recommendations shall include the heritages which a member's
+  * 1.5.1 - The system shall provide a subscription system.
+  * 1.5.2 - Members shall be able to follow/unfollow other members.
+  * 1.6.1 - The system shall provide a recommendation system.
+  * 1.6.6 - Recommendations shall include the heritages which a member's
 following members follow.
-  * 1.7.2 - Cultural heritage objects shall be semantically tagged by the user.
-  * 1.7.3 - Cultural heritage objects shall contain fields name, description,
+  * 1.7.2 - Cultural heritage objects shall be semantically tagged by the user.
+  * 1.7.3 - Cultural heritage objects shall contain fields name, description,
 date and place.
-  * 1.8.1 - Members shall be able to add semantic tags to the system.
-  * 1.8.2 - Members shall be guided to create well defined and mutually
+  * 1.8.1 - Members shall be able to add semantic tags to the system.
+  * 1.8.2 - Members shall be guided to create well defined and mutually
 exclusive semantic tags.
 During presentation;
 * Our scenario for the demo was qualified to show the new additions of our
