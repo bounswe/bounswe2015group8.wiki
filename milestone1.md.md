@@ -1,24 +1,24 @@
- # MILESTONE REPORT 1 #
-## Milestone number and Name
+ # MILESTONE REPORT 1 
+### Milestone number and Name
 
-## Date of Milestone
+### Date of Milestone
 
-## Objectives of milestone
+### Objectives of milestone
 
-## Major work associated with the milestone
+### Major work associated with the milestone
 
-## Description and evidence of the milestone
+### Description and evidence of the milestone
 
-## Assessment of milestone
+### Assessment of milestone
 
-## How well the objectives were met
+### How well the objectives were met
 
-## Tools and technologies
+### Tools and technologies
 
-## Execution of plan
+### Execution of plan
 
-## Team process management
+### Team process management
 
-## Alignment with customer
+### Alignment with customer
 
-## Next Milestone
+### Next Milestone
