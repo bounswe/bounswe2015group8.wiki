@@ -225,8 +225,10 @@ Generally we were good at working as a team, stayed in communication. We
 always have team spirit.
 
 #### Next Milestone
-Milestone #4 –Recommendation along with Testing and Documentation
+Milestone #4 Recommendation along with Testing and Documentation
+
 **Date of Milestone #4 :** 12/22/2015
+
 * After the 4th milestone, our system will be able to recommend cultural heritage,
 posts depending on their previous searches or subscriptions. Right now, the
 recommendation simple is really simple and it will be enhanced for the next
