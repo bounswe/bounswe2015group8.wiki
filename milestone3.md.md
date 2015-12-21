@@ -1,7 +1,7 @@
  # MILESTONE REPORT 3 #
 
 #### Milestone number and Name
-* #3 – Semantic Search/Follow-Unfollow System
+* Semantic Search/Follow-Unfollow System
 
 * Project Name : WeStory
 
