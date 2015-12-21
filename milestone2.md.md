@@ -112,8 +112,8 @@ What we should do for the next milestone
 * Front-end and back-end teams of the web application can work in parallel for searching system, while the android team can complete what is missing from the second milestone and begin to design the searching system.
 * After implementing and testing the searching system, the back-end team should write the rest api for the android team.
 * After the android team makes the searching system work and tests it, we can move to the recommendation system.
-* Here again, we need some kind of research to determine what kind of a recommendation algorithm we should use. Maybe we can search some simple machine learning algorithms.
-* Then, we should decide what to use as a recommendation system, and begin to implement it.
-* Again, front-end team and back-end team can work in parallel for the web application while the android team can design the pages of the mobile application.
-* After implementing it successfully, we should all test it. If the tests are successful, the back-end team should write the rest api for the recommendation system and android team should connect the back-end to the api.
-* After everything is tested, we should populate the production database and get ready for the deployment.
+* Here again, we need some kind of research to determine what kind of a recommendation algorithm we should use. Maybe we can search some simple machine learning algorithms.
+* Then, we should decide what to use as a recommendation system, and begin to implement it.
+* Again, front-end team and back-end team can work in parallel for the web application while the android team can design the pages of the mobile application.
+* After implementing it successfully, we should all test it. If the tests are successful, the back-end team should write the rest api for the recommendation system and android team should connect the back-end to the api.
+* After everything is tested, we should populate the production database and get ready for the deployment.
