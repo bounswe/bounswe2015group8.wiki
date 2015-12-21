@@ -235,17 +235,17 @@ more extensive algorithm. Also, if time allows, we would like to add some
 gamification elements into the project before the end.
 
 **What we should do for the next milestone**
-* We should complete the profile page implementation and allow the users
+* We should complete the profile page implementation and allow the users
 to enter their interested area/cultures.
-* We should enhance the recommendation algorithm by considering the
+* We should enhance the recommendation algorithm by considering the
 preferences and interests of the members.
-* The REST API for search/feed/recommendation should be implemented.
-* We can extend our searching mechanism by enabling search by title and
+* The REST API for search/feed/recommendation should be implemented.
+* We can extend our searching mechanism by enabling search by title and
 search by owner. (An advanced search option can be added)
-* We should write documentation for our project, probably using doxygen.
-* We should test our system by both using the graphical user interface and
+* We should write documentation for our project, probably using doxygen.
+* We should test our system by both using the graphical user interface and
 writing unit tests.
-* Android pages for searching/recommendation should be implemented.
-* We should complete the feature of tag addition in Android application
-* If time allows, we can add some gamification elements, which would
+* Android pages for searching/recommendation should be implemented.
+* We should complete the feature of tag addition in Android application
+* If time allows, we can add some gamification elements, which would
 make the user enjoy our application more.
