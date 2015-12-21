@@ -188,28 +188,31 @@ search, following is initialized but not finished.
 deployment/testing/bug fixes.
 
 #### Team process management
+
 **Web Frontend:** Berk Salmanoğlu, Başak Tuğçe Eskili
+
 **Web Backend:** Gökcan Çantalı, Göktuğ Erce Gürel, Siray Ocak , Mert Yasin
+
 **Android:** Buğrahan Memiş, Doruk Kilitçioğlu, Muhammed Ali Arslanbenzer
 
 * Task Distribution
-*Berk Salmanoğlu:* General revisions of pages, CSS design of searching system,
+* Berk Salmanoğlu:* General revisions of pages, CSS design of searching system,
 helping Google Map API integration, design for tag addition/display
-*Başak Tuğçe Eskili:* General revisions of pages, design of follow/unfollow system
+* Başak Tuğçe Eskili:* General revisions of pages, design of follow/unfollow system
 and the simple recommendation system.
-*Göktuğ Erce Gürel:* Cloudinary integration into the project, API for tag
+* Göktuğ Erce Gürel:* Cloudinary integration into the project, API for tag
 addition/viewing, back-end implementation of following system.
-*Gökcan Çantalı:* Back-end implementation of semantic tagging, semantic
+* Gökcan Çantalı:* Back-end implementation of semantic tagging, semantic
 searching and feed, bug fix on comment API, helping Google Map API integration.
-*Mert Yaşin:* Back-end implementation of following heritages, unfollowing
+* Mert Yaşin:* Back-end implementation of following heritages, unfollowing
 members and the simple recommendation system.
-*Siray Ocak:* Back-end implementation of editing posts, testing the system and
+* Siray Ocak:* Back-end implementation of editing posts, testing the system and
 initializing the profile page implementation
 Buğrahan Memiş: Improvement of the android login/signup pages and
 initializing feed and search design.
-*Doruk Kilitçioğlu:* Connecting post/heritage upload to REST API, design
+* Doruk Kilitçioğlu:* Connecting post/heritage upload to REST API, design
 improvements of post pages and displaying tags, model updates when necessary.
-*Muhammed Ali Arslanbenzer:* Design of profile page, connecting voting
+* Muhammed Ali Arslanbenzer:* Design of profile page, connecting voting
 functionalities to REST API, overall design of commenting page
 
 #### Alignment with customer
