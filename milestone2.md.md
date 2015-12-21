@@ -106,12 +106,12 @@ Generally we were good at working as a team, stayed in communication. We always 
 * After the second milestone, the system will be able to recommend cultural heritages, posts or users to other users with respect to their interest by checking the user’s preferences/interests and the posts he/she upvoted and the cultural heritages he/she followed. In addition, there will be a searching system where the users can look for the cultural heritages and posts using keywords which will match tags/content of the stories/cultural heritages. Moreover, the search is supposed to work semantically, so if there are no results for the search, the system can recommend semantically related contents.
 
 What we should do for the next milestone
-* Researching for a semantic search/tag library which we can use in our project, with the purpose of retrieving the semantically related content of searching keywords.
-* Then, we should test the semantic search/tag libraries which we have learned about and decide which one is the best.
-* After that, we should begin to integrate it into our project.
-* Front-end and back-end teams of the web application can work in parallel for searching system, while the android team can complete what is missing from the second milestone and begin to design the searching system.
-* After implementing and testing the searching system, the back-end team should write the rest api for the android team.
-* After the android team makes the searching system work and tests it, we can move to the recommendation system.
+* Researching for a semantic search/tag library which we can use in our project, with the purpose of retrieving the semantically related content of searching keywords.
+* Then, we should test the semantic search/tag libraries which we have learned about and decide which one is the best.
+* After that, we should begin to integrate it into our project.
+* Front-end and back-end teams of the web application can work in parallel for searching system, while the android team can complete what is missing from the second milestone and begin to design the searching system.
+* After implementing and testing the searching system, the back-end team should write the rest api for the android team.
+* After the android team makes the searching system work and tests it, we can move to the recommendation system.
 * Here again, we need some kind of research to determine what kind of a recommendation algorithm we should use. Maybe we can search some simple machine learning algorithms.
 * Then, we should decide what to use as a recommendation system, and begin to implement it.
 * Again, front-end team and back-end team can work in parallel for the web application while the android team can design the pages of the mobile application.
