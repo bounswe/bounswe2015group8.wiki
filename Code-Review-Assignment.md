@@ -2,7 +2,7 @@ You can check our reviews here:
 
 | Reviewer     | Code Belongs To |  Link To Review                                         |Link to Corrected Commits|
 |:------------:|:---------------:|:-------------------------------------------------------:|:-:|
-| Gokcan       | Goktug          | <a href="https://github.com/bounswe/bounswe2015group8/issues/300">Issue 300</a> ||
+| Gokcan       | Goktug          | <a href="https://github.com/bounswe/bounswe2015group8/issues/300">Issue 300</a> |a5a1357a313c4d94721f2c1f4aec9f9ac1755297|
 | Doruk        | Gokcan          | <a href="https://github.com/bounswe/bounswe2015group8/issues/302">Issue 302</a> | <a href="https://github.com/bounswe/bounswe2015group8/commit/52f48f6dd78d2784cfd4c2995c879e7c045f8f55">Commit #52f48f6 </a>|
 | Berk         | Bugrahan        | <a href="https://github.com/bounswe/bounswe2015group8/issues/303">Issue 303</a> ||
 | Siray        | Ali             | <a href="https://github.com/bounswe/bounswe2015group8/issues/308">Issue 308</a> |<a href="https://github.com/bounswe/bounswe2015group8/commit/c1d510bb8f3f82e48fafd2b822e8bc04a5a2b424">Commit #c1d510b </a>||
