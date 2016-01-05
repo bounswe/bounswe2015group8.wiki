@@ -22,10 +22,10 @@ We did [milestone presentation](https://drive.google.com/file/d/0By7IRGOWELRcT1V
 
 # Suggestions #
 
-*Heritages may be list according to their locations.
-*Post-Heritage relations may be designed as many-to-many
-*Heritages may be linked each other based on their tags. For example a heritage about Turkish Weddings may be related to Weddings heritage if they have common tags about wedding.
-*Both heritages and posts may have location component
-*We may suggest stories to our new user to warm them up.
+* Heritages may be list according to their locations.
+* Post-Heritage relations may be designed as many-to-many
+* Heritages may be linked each other based on their tags. For example a heritage about Turkish Weddings may be related to Weddings heritage if they have common tags about wedding.
+* Both heritages and posts may have location component
+* We may suggest stories to our new user to warm them up.
 
 
