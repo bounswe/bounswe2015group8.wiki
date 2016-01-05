@@ -57,6 +57,7 @@
   * [Meeting Notes #17 - 26.10.15 - Mon](MeetingNotes17)
   * [Meeting Notes #18 - 03.11.15 - Tue](MeetingNotes18)
   * [Meeting Notes #19 - 06.11.15 - Fri](MeetingNotes19)
+  * [Milestone #2 Notes - 17.11.15 - Tue](Milestone2Notes.md)
 
 ---
 * Group Members
