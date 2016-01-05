@@ -1,4 +1,4 @@
-# Milestone #3 - 8 December 2015, Tuesday#
+# Milestone #4 - 8 December 2015, Tuesday#
 
 **Location:** Eta A2
 **Time:** 15.00
