@@ -60,6 +60,7 @@
   * [Milestone #2 Notes - 17.11.15 - Tue](Milestone2Notes.md)
   * [Milestone #3 Notes - 08.12.15 - Tue](Milestone3Notes.md)
   * [Milestone #4 Notes - 22.12.15 - Tue](Milestone4Notes.md)
+
 ---
 * Group Members
 
