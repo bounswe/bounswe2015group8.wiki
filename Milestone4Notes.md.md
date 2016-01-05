@@ -17,7 +17,7 @@
 
 # What was done at meeting #
 
-We did [milestone presentation](https://drive.google.com/file/d/0By7IRGOWELRcRVpSLVZPXzlEalE/view?usp=sharing) and demo. 
+We did [milestone presentation](https://drive.google.com/file/d/0By7IRGOWELRcRVpSLVZPXzlEalE/view?usp=sharing) and demo. Report of this milestone is [here](milestone4.md).
 
 # Suggestions #
 
