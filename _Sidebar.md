@@ -34,6 +34,7 @@
   * [Doxygen Documentation](DoxygenDocumentation.md)
   * [Activity Diagrams](Activity-Diagrams)
   * [Code Review Assignment] (Code-Review-Assignment)
+  * [User Manual] (User Manual)
 
 ---
 * Meeting Notes
