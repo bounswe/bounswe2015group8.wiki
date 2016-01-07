@@ -30,6 +30,7 @@ The project will be web based and it will also have an Android application. An A
   * [Doxygen Documentation](DoxygenDocumentation.md)
   * [Activity Diagrams](Activity-Diagrams)
   * [Code Review Assignment](Code-Review-Assignment)
+  * [User Manual](User Manual)
 
 ## Meeting Notes ##
   * [Meeting Notes #1 - 20.02.15 - Fr](MeetingNotes1.md)
